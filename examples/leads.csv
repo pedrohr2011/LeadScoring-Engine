@@ -1,0 +1,4 @@
+email,company,source,budget,urgency,engagement,company_size
+ana@example.com,Acme,referral,12000,high,9,80
+bruno@example.com,Small Co,organic,2500,medium,4,10
+carla@example.com,Studio Local,organic,800,low,2,3
